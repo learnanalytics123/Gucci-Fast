@@ -15,11 +15,7 @@
         <div class="mobile-nav-link-item"><a href="women.html">Women</a></div>
         <div class="mobile-nav-link-item"><a href="men.html">Men</a></div>
         <div class="mobile-nav-link-item"><a href="children.html">Children</a></div>
-        <div class="mobile-nav-link-item"><a href="travel.html">Travel</a></div>
         <div class="mobile-nav-link-item"><a href="jewelry.html">Jewelry &amp; Watches</a></div>
-        <div class="mobile-nav-link-item"><a href="decor.html">D&eacute;cor &amp; Lifestyle</a></div>
-        <div class="mobile-nav-link-item"><a href="beauty.html">Fragrances &amp; Make-Up</a></div>
-        <div class="mobile-nav-link-item"><a href="gifts.html">Gifts</a></div>
       </div>
       <div class="mobile-nav-extras">
         <a href="#">Gucci Services</a>
@@ -85,9 +81,6 @@
           <h5>Explore</h5>
           <ul>
             <li><a href="children.html">Children</a></li>
-            <li><a href="travel.html">Travel</a></li>
-            <li><a href="decor.html">D&eacute;cor &amp; Lifestyle</a></li>
-            <li><a href="gifts.html">Gifts</a></li>
             <li><a href="about.html">About Gucci</a></li>
             <li><a href="contact.html">Contact Us</a></li>
             <li><a href="stores.html">Store Locator</a></li>

@@ -219,5 +219,32 @@
       cards.forEach(c => grid.appendChild(c));
     }
   </script>
+  <!-- CLIENT ADVISOR BUTTON -->
+<div id="advisor-btn">
+  <span>Click here to Start Shopping!</span>
+</div>
+
+<!-- OVERLAY -->
+<div id="advisor-box">
+
+  <!-- HEADER -->
+  <div class="sb-header">
+    Style Assistant
+    <button id="advisor-close">✕</button>
+  </div>
+
+  <!-- CHAT AREA -->
+  <div id="advisor-messages"></div>
+
+  <!-- INPUT -->
+  <div class="sb-input-area">
+    <input id="advisor-text" type="text" placeholder="Ask me for styles..." />
+    <button id="advisor-send">Send</button>
+  </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="./js/client-advisor.js"></script>
 </body>
 </html>

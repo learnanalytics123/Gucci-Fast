@@ -14,13 +14,18 @@ function saveState() {
 }
 
 // ── Cart ──────────────────────────────────────────
+
 function addToCart(product) {
-  const existing = state.cart.find(i => i.id === product.id && i.size === product.size);
+  const existing = state.cart.find(
+    i => i.id === product.id && i.size === product.size
+  );
+
   if (existing) {
     existing.qty++;
   } else {
     state.cart.push({ ...product, qty: 1 });
   }
+
   saveState();
   updateCartBadge();
   renderCart();
@@ -97,12 +102,20 @@ function openCart() {
   document.querySelector('.cart-overlay')?.classList.add('open');
   document.querySelector('.cart-drawer')?.classList.add('open');
   document.body.style.overflow = 'hidden';
+
+  // 👇 disable chatbot button
+  const advisorBtn = document.getElementById("advisor-btn");
+  if (advisorBtn) advisorBtn.style.display = "none";
 }
 
 function closeCart() {
   document.querySelector('.cart-overlay')?.classList.remove('open');
   document.querySelector('.cart-drawer')?.classList.remove('open');
   document.body.style.overflow = '';
+
+  // 👇 bring chatbot button back
+  const advisorBtn = document.getElementById("advisor-btn");
+  if (advisorBtn) advisorBtn.style.display = "block";
 }
 
 // ── Product Rendering Engine ─────────────────────────

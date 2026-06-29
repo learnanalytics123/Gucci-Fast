@@ -97,7 +97,6 @@
         <div class="service-card-content">
           <h3 class="service-card-title">Personalization</h3>
           <p class="service-card-desc">Emboss select items with your initials to create a truly unique present.</p>
-          <a href="gifts.html" class="service-card-link">Discover The Gift Collection</a>
         </div>
       </div>
     </section>
@@ -264,5 +263,33 @@
       renderProductGrid('homeBestsellers', picks);
     }
   </script>
+
+<!-- CLIENT ADVISOR BUTTON -->
+<div id="advisor-btn">
+  <span>Click here to Start Shopping!</span>
+</div>
+
+<!-- OVERLAY -->
+<div id="advisor-box">
+
+  <!-- HEADER -->
+  <div class="sb-header">
+    Style Assistant
+    <button id="advisor-close">✕</button>
+  </div>
+
+  <!-- CHAT AREA -->
+  <div id="advisor-messages"></div>
+
+  <!-- INPUT -->
+  <div class="sb-input-area">
+    <input id="advisor-text" type="text" placeholder="Ask me for styles..." />
+    <button id="advisor-send">Send</button>
+  </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="./js/client-advisor.js"></script>
 </body>
 </html>
