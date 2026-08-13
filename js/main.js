@@ -33,15 +33,20 @@ function addToCart(product) {
 }
 
 function removeFromCart(id, size) {
-  state.cart = state.cart.filter(i => !(i.id === id && i.size === size));
+  state.cart = state.cart.filter(
+    i => !(String(i.id) === String(id) && String(i.size) === String(size))
+  );
   saveState();
   updateCartBadge();
   renderCart();
 }
 
 function changeQty(id, size, delta) {
-  const item = state.cart.find(i => i.id === id && i.size === size);
+  const item = state.cart.find(
+    i => String(i.id) === String(id) && String(i.size) === String(size)
+  );
   if (!item) return;
+
   item.qty = Math.max(1, item.qty + delta);
   saveState();
   renderCart();
